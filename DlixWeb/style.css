@@ -1982,4 +1982,118 @@ body,
         border-radius: 0 !important;
     }
 }
+/* ================= МОБИЛЬНАЯ НИЖНЯЯ ПАНЕЛЬ: ТОЛЬКО ЧАТЫ, ЗВОНКИ И НАСТРОЙКИ ================= */
+@media (max-width: 768px) {
+    .sidebar [data-tab="contacts"],
+    .sidebar [data-tab="channels"],
+    #openExploreBtn {
+        display: none !important;
+    }
+
+    .sidebar {
+        justify-content: space-evenly !important;
+        padding: 6px 12px !important;
+        height: 62px !important;
+    }
+
+    .sidebar .side-btn {
+        max-width: 110px !important;
+        font-size: 11px !important;
+        font-weight: 600 !important;
+        gap: 3px !important;
+    }
+}
+
+@media (min-width: 769px) {
+    #mobileCallsTabBtn {
+        display: none !important;
+    }
+}
+/* ================= ЧИСТЫЙ МОБИЛЬНЫЙ ЧАТ: КНОПКА "+" СЛЕВА И ПЛОТНЫЙ ФОН ================= */
+@media (max-width: 768px) {
+    /* На телефоне окно чата непрозрачное, чтобы сзади не просвечивали посторонние элементы */
+    #appScreen.mobile-chat-open .chat-area {
+        background-color: #EFE6DC !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+    }
+
+    /* Прячем второстепенные кнопки в строке ввода — они переезжают в меню "+" */
+    .input-bar label[for="chatImageInput"],
+    .input-bar #emojiBtn,
+    .input-bar #openSketchBtn {
+        display: none !important;
+    }
+
+    .input-bar {
+        display: flex !important;
+        align-items: center !important;
+        gap: 6px !important;
+        padding: 6px 8px !important;
+        margin: 0 8px 8px !important;
+    }
+
+    #messageInput {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        font-size: 15px !important;
+    }
+}
+
+@media (min-width: 769px) {
+    #kvMobileAttachMenuBtn,
+    #kvMobileAttachPopover {
+        display: none !important;
+    }
+}
+/* ================= КОМПАКТНАЯ ШАПКА ОТКРЫТОГО ЧАТА НА ТЕЛЕФОНЕ ================= */
+@media (max-width: 768px) {
+    /* Выравниваем шапку в одну чёткую строку без перекосов */
+    .chat-header {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 8px 10px !important;
+        min-height: 54px !important;
+        gap: 8px !important;
+    }
+
+    .chat-header-info {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+    }
+
+    /* Обрезаем длинное название чата многоточием, чтобы не ломало шапку */
+    #currentChatTitle {
+        font-size: 15px !important;
+        margin: 0 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        max-width: 185px !important;
+    }
+
+    #currentChatStatus {
+        font-size: 11px !important;
+        display: block !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        max-width: 185px !important;
+    }
+
+    /* Скрываем дублирующую кнопку профиля справа — панель открывается по клику на имя/аватар */
+    #toggleProfileBtn {
+        display: none !important;
+    }
+
+    /* Оставляем в правом углу только аккуратную кнопку звонка */
+    .chat-header-actions {
+        flex-shrink: 0 !important;
+        gap: 2px !important;
+    }
+}
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KIVOX Messenger</title>
+    <title>hivox Messenger</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
     <!-- ЭКРАН ВХОДА / РЕГИСТРАЦИИ -->
     <div id="authScreen" class="auth-screen">
         <div class="auth-card">
-            <h1 class="logo">KIVOX</h1>
+            <h1 class="logo">hivox</h1>
             <p class="subtitle" id="authSubtitle">Вход в мессенджер</p>
 
             <input type="text" id="authName" placeholder="Ваше имя (например, Алексей)" class="hidden">
@@ -51,10 +51,10 @@
         <!-- 2. Список чатов -->
         <section class="chat-list-panel">
             <div class="panel-header">
-                <h2>Kivox</h2>
+                <h2>hivox</h2>
                 <button id="newChatBtn" class="icon-btn" title="Новый чат">+</button>
             </div>
-            <!-- Папки чатов KIVOX -->
+            <!-- Папки чатов hivox -->
             <div class="chat-folders-bar" id="chatFoldersBar">
                 <button class="folder-tab active" data-folder="all">Все <span class="folder-badge" id="cnt-all">1</span></button>
                 <button class="folder-tab" data-folder="dm">Личные <span class="folder-badge" id="cnt-dm">0</span></button>
@@ -150,10 +150,10 @@
 
         </main>
 
-                        <!-- 4. Правая панель профиля KIVOX -->
+                        <!-- 4. Правая панель профиля hivox -->
         <aside class="profile-panel hidden" id="profilePanel" style="width: 330px;">
             <div class="panel-header">
-                <h3>Профиль KIVOX</h3>
+                <h3>Профиль hivox</h3>
                 <button class="icon-btn" id="closeProfileBtn">✕</button>
             </div>
 
@@ -168,11 +168,11 @@
                 <div style="text-align:center;">
                     <h3 id="profileName" style="display:inline-flex; align-items:center; gap:5px;">Пользователь</h3>
                     <span style="color:#3B82F6; font-size:15px;">✔</span>
-                    <div id="profileUsernameTag" style="color:#94A3B8; font-size:12px;">@kivox_user</div>
+                    <div id="profileUsernameTag" style="color:#94A3B8; font-size:12px;">@hivox_user</div>
                     <p id="profileStatus" class="status-text" style="margin-top:4px;">🟢 В сети</p>
                 </div>
 
-                <div class="thought-bubble" id="profileThoughtBubble">💭 На связи в KIVOX!</div>
+                <div class="thought-bubble" id="profileThoughtBubble">💭 На связи в hivox!</div>
 
                 <!-- Трек профиля -->
                 <div class="profile-music-card">
@@ -181,13 +181,13 @@
                         <button id="playProfileTrackBtn" class="btn-coral" style="padding:3px 10px; font-size:11px; border-radius:12px;">▶ Играть</button>
                     </div>
                     <div id="profileTrackTitle" style="font-size:13px; font-weight:600; color:#FFFFFF; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">
-                        KIVOX Night Synthwave — Midnight
+                        hivox Night Synthwave — Midnight
                     </div>
                 </div>
 
                 <!-- Карточка инфо -->
                 <div class="dlix-card">
-                    <div class="info-row"><span class="info-label">О себе:</span><span id="profileBio">Пользователь KIVOX</span></div>
+                    <div class="info-row"><span class="info-label">О себе:</span><span id="profileBio">Пользователь hivox</span></div>
                     <div class="info-row"><span class="info-label">Сообщений:</span><span id="profileMsgCount">0</span></div>
                     <div class="info-row"><span class="info-label">Ранг:</span><span id="profileRank">⚡ Новичок</span></div>
                 </div>
@@ -255,7 +255,7 @@
                 <div class="drawer-sub" id="drawerHandle">@username</div>
                 <div class="info-card">
                     <div class="info-line"><span>Статус</span><strong id="drawerStatus">В сети</strong></div>
-                    <div class="info-line"><span>Описание</span><strong id="drawerBio">Пользователь KIVOX</strong></div>
+                    <div class="info-line"><span>Описание</span><strong id="drawerBio">Пользователь hivox</strong></div>
                     <div class="info-line"><span>Защита</span><strong>AES-256 E2EE</strong></div>
                 </div>
             </div>
@@ -322,11 +322,11 @@
     </div>
 
     <!-- МОДАЛЬНОЕ ОКНО НАСТРОЕК DLIX -->
-        <!-- ПУЛЬТ УПРАВЛЕНИЯ KIVOX (4 РАЗДЕЛА) -->
+        <!-- ПУЛЬТ УПРАВЛЕНИЯ hivox (4 РАЗДЕЛА) -->
     <div id="settingsModal" class="modal-overlay hidden">
         <div class="dlix-settings-card" style="width: 580px; max-height: 90vh; overflow-y: auto;">
             <div class="modal-header">
-                <h2>⚡ Настройки KIVOX</h2>
+                <h2>⚡ Настройки hivox</h2>
                 <button id="closeSettingsBtn" class="icon-btn">✕</button>
             </div>
 
@@ -362,7 +362,7 @@
                     </div>
                     <div class="dlix-field">
                         <label>Username (@ник)</label>
-                        <input type="text" id="setEditUsername" placeholder="@kivox_user">
+                        <input type="text" id="setEditUsername" placeholder="@hivox_user">
                     </div>
                 </div>
 
@@ -401,7 +401,7 @@
 
                 <div class="settings-item">
                     <div>
-                        <strong>🎨 Акцентный цвет KIVOX</strong>
+                        <strong>🎨 Акцентный цвет hivox</strong>
                         <p class="profile-phone">Цвет кнопок и твоих сообщений</p>
                     </div>
                     <div class="ring-selector" id="accentColorSelector">
@@ -418,7 +418,7 @@
                         <p class="profile-phone">Выбери узор или загрузи своё фото</p>
                     </div>
                     <div style="display:flex; gap:8px; align-items:center;">
-                        <select id="chatBgSelect" class="kivox-select">
+                        <select id="chatBgSelect" class="hivox-select">
                             <option value="default">Чистый фон</option>
                             <option value="dots">Звёздная сетка</option>
                             <option value="glow">Неоновое сияние</option>
@@ -435,12 +435,12 @@
                         <p class="profile-phone">Шрифт и скругление углов</p>
                     </div>
                     <div style="display:flex; gap:8px;">
-                        <select id="fontSizeSelect" class="kivox-select">
+                        <select id="fontSizeSelect" class="hivox-select">
                             <option value="13px">Мелкий</option>
                             <option value="15px" selected>Обычный</option>
                             <option value="18px">Крупный</option>
                         </select>
-                        <select id="bubbleRadiusSelect" class="kivox-select">
+                        <select id="bubbleRadiusSelect" class="hivox-select">
                             <option value="8px">Строгие</option>
                             <option value="18px" selected>Обычные</option>
                             <option value="26px">Круглые</option>
@@ -457,7 +457,7 @@
                         <p class="profile-phone">Звук при новом сообщении</p>
                     </div>
                     <div style="display:flex; gap:8px;">
-                        <select id="soundTypeSelect" class="kivox-select">
+                        <select id="soundTypeSelect" class="hivox-select">
                             <option value="chime">Мягкий звон</option>
                             <option value="cyber">Кибер-сигнал</option>
                             <option value="crystal">Кристалл</option>
@@ -483,7 +483,7 @@
                         <strong>👻 Режим невидимки</strong>
                         <p class="profile-phone">Скрывать свой статус «В сети» от других</p>
                     </div>
-                    <input type="checkbox" id="invisibleToggle" class="kivox-switch">
+                    <input type="checkbox" id="invisibleToggle" class="hivox-switch">
                 </div>
 
                 <div class="settings-item">
@@ -491,7 +491,7 @@
                         <strong>🙈 Скрыть текст в списке чатов</strong>
                         <p class="profile-phone">Показывать «Новое сообщение» вместо текста</p>
                     </div>
-                    <input type="checkbox" id="hidePreviewToggle" class="kivox-switch">
+                    <input type="checkbox" id="hidePreviewToggle" class="hivox-switch">
                 </div>
 
                 <div class="settings-item">
@@ -499,7 +499,7 @@
                         <strong>🔐 ПИН-код на вход (4 цифры)</strong>
                         <p class="profile-phone">Оставь пустым, чтобы отключить</p>
                     </div>
-                    <input type="password" id="pinCodeInput" maxlength="4" placeholder="Например: 1234" class="kivox-select" style="width:130px; text-align:center;">
+                    <input type="password" id="pinCodeInput" maxlength="4" placeholder="Например: 1234" class="hivox-select" style="width:130px; text-align:center;">
                 </div>
 
                 <div class="settings-item">
@@ -522,7 +522,7 @@
 
     <div id="pinLockOverlay" class="modal-overlay hidden" style="z-index: 4000;">
         <div class="auth-card" style="width: 320px;">
-            <h2>🔐 KIVOX заблокирован</h2>
+            <h2>🔐 hivox заблокирован</h2>
             <p class="subtitle">Введите 4-значный ПИН-код</p>
             <input type="password" id="unlockPinInput" maxlength="4" placeholder="••••" style="text-align:center; font-size:22px; letter-spacing:8px;">
             <button id="unlockPinBtn" class="btn-coral">Разблокировать</button>
@@ -533,7 +533,7 @@
     <div id="addContactModal" class="modal-overlay hidden">
         <div class="modal-card" style="width: 360px;">
             <div class="modal-header">
-                <h3>👤 Новый контакт KIVOX</h3>
+                <h3>👤 Новый контакт hivox</h3>
                 <button id="closeAddContactBtn" class="icon-btn">✕</button>
             </div>
             <p class="subtitle" style="text-align:left;">Найдите собеседника по @username или номеру телефона</p>
@@ -549,7 +549,7 @@
         </div>
     </div>
 
-    <!-- ОТДЕЛЬНОЕ БОЛЬШОЕ ОКНО НАСТРОЕК KIVOX -->
+    <!-- ОТДЕЛЬНОЕ БОЛЬШОЕ ОКНО НАСТРОЕК hivox -->
     <div id="kvSettingsModal" class="modal-overlay hidden">
         <div class="kv-modal-window">
             <!-- Левая колонка меню в окне настроек -->
@@ -558,7 +558,7 @@
                     <div class="profile-avatar-big ring-coral" id="kvHeroAvatar" style="width:52px; height:52px; font-size:22px;">👤</div>
                     <div style="min-width:0;">
                         <div id="kvHeroName" style="font-weight:700; font-size:15px;">Пользователь</div>
-                        <div id="kvHeroUsername" style="font-size:12px; color:var(--coffee-accent);">@kivox_user</div>
+                        <div id="kvHeroUsername" style="font-size:12px; color:var(--coffee-accent);">@hivox_user</div>
                     </div>
                 </div>
 
@@ -610,7 +610,7 @@
                     <div id="kvtab-design" class="kv-tab-pane hidden">
                         <div class="settings-item">
                             <div><strong>Обои области чата</strong></div>
-                            <select id="chatBgSelect" class="kivox-select">
+                            <select id="chatBgSelect" class="hivox-select">
                                 <option value="default">Сливочный латте</option>
                                 <option value="dots">Кофейная сетка</option>
                                 <option value="glow">Карамельный блик</option>
@@ -624,7 +624,7 @@
                         </div>
                         <div class="settings-item">
                             <div><strong>Размер текста сообщений</strong></div>
-                            <select id="fontSizeSelect" class="kivox-select">
+                            <select id="fontSizeSelect" class="hivox-select">
                                 <option value="13px">Компактный (13px)</option>
                                 <option value="14px" selected>Обычный (14px)</option>
                                 <option value="17px">Крупный (17px)</option>
@@ -632,7 +632,7 @@
                         </div>
                         <div class="settings-item">
                             <div><strong>Скругление пузырьков</strong></div>
-                            <select id="bubbleRadiusSelect" class="kivox-select">
+                            <select id="bubbleRadiusSelect" class="hivox-select">
                                 <option value="8px">Строгие</option>
                                 <option value="16px" selected>Обычные</option>
                                 <option value="24px">Мягкие круглые</option>
@@ -645,7 +645,7 @@
                         <div class="settings-item">
                             <div><strong>Мелодия сообщений</strong></div>
                             <div style="display:flex; gap:6px;">
-                                <select id="soundTypeSelect" class="kivox-select">
+                                <select id="soundTypeSelect" class="hivox-select">
                                     <option value="chime">Мягкий звон</option>
                                     <option value="cyber">Кибер-сигнал</option>
                                     <option value="crystal">Кристалл</option>
@@ -664,15 +664,15 @@
                     <div id="kvtab-privacy" class="kv-tab-pane hidden">
                         <div class="settings-item">
                             <div><strong>Режим невидимки</strong><div style="font-size:12px; color:var(--text-mocha);">Скрывать статус «В сети»</div></div>
-                            <input type="checkbox" id="invisibleToggle" class="kivox-switch">
+                            <input type="checkbox" id="invisibleToggle" class="hivox-switch">
                         </div>
                         <div class="settings-item">
                             <div><strong>Скрыть текст в списке чатов</strong><div style="font-size:12px; color:var(--text-mocha);">Заменять превью на «Новое сообщение»</div></div>
-                            <input type="checkbox" id="hidePreviewToggle" class="kivox-switch">
+                            <input type="checkbox" id="hidePreviewToggle" class="hivox-switch">
                         </div>
                         <div class="settings-item">
                             <div><strong>ПИН-код на вход (4 цифры)</strong></div>
-                            <input type="password" id="pinCodeInput" maxlength="4" placeholder="••••" class="kivox-select" style="width:95px; text-align:center;">
+                            <input type="password" id="pinCodeInput" maxlength="4" placeholder="••••" class="hivox-select" style="width:95px; text-align:center;">
                         </div>
                     </div>
 
@@ -680,7 +680,7 @@
                     <div id="kvtab-system" class="kv-tab-pane hidden">
                         <div class="settings-item">
                             <div><strong>Отправка по Enter</strong><div style="font-size:12px; color:var(--text-mocha);">Enter — отправить, Shift+Enter — перенос</div></div>
-                            <input type="checkbox" checked disabled class="kivox-switch">
+                            <input type="checkbox" checked disabled class="hivox-switch">
                         </div>
                         <div class="settings-item">
                             <div><strong>Экспорт переписки</strong><div style="font-size:12px; color:var(--text-mocha);">Скачать текущий чат в текстовый файл</div></div>
@@ -700,7 +700,7 @@
         </div>
     </div>
 
-    <!-- УМНОЕ ОКНО ДОБАВЛЕНИЯ КОНТАКТОВ KIVOX -->
+    <!-- УМНОЕ ОКНО ДОБАВЛЕНИЯ КОНТАКТОВ hivox -->
     <div id="addContactModal" class="modal-overlay hidden">
         <div class="modal-card" style="width: 410px;">
             <div class="modal-header">
@@ -747,7 +747,7 @@
 <script src="live-status.js"></script>
 <script src="mobile.js"></script>
 <script src="pro-features.js"></script>
-<script src="kivox-engine.js"></script>
+<script src="hivox-engine.js"></script>
 <script src="settings-modal.js"></script>
 <script src="profile-card.js"></script>
 <script src="sketch.js"></script>
@@ -844,6 +844,182 @@ window.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+    const sidebar = document.querySelector(".sidebar");
+    const settingsBtn = document.getElementById("openSettingsBtn");
+    const chatList = document.getElementById("chatList");
+    if (!sidebar || !settingsBtn || !chatList) return;
+
+    // 1. Вставляем кнопку «Звонки» ровно между Чатами и Настройками
+    const callsBtn = document.createElement("button");
+    callsBtn.id = "mobileCallsTabBtn";
+    callsBtn.className = "side-btn";
+    callsBtn.innerHTML = `
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>Звонки</span>
+    `;
+    sidebar.insertBefore(callsBtn, settingsBtn);
+
+    // 2. При клике на «Звонки» показываем список контактов для мгновенного вызова
+    callsBtn.addEventListener("click", () => {
+        document.querySelectorAll(".sidebar .side-btn").forEach(b => b.classList.remove("active"));
+        callsBtn.classList.add("active");
+        document.getElementById("appScreen")?.classList.remove("mobile-chat-open");
+
+        const titleEl = document.querySelector(".chat-list-panel .panel-header h2");
+        if (titleEl) titleEl.textContent = "Звонки";
+
+        const directChats = (typeof chatsData !== "undefined" ? chatsData : []).filter(c => !c.isGroup && !c.isChannel && c.name !== "Избранное");
+        chatList.innerHTML = directChats.length ? "" : `<div style="padding:18px;font-size:13px;color:var(--text-mocha);text-align:center;">Нет личных контактов для звонка. Добавьте пользователя через «+» в Чатах.</div>`;
+
+        directChats.forEach(c => {
+            const row = document.createElement("div");
+            row.className = "chat-item";
+            row.style.cssText = "display:flex;align-items:center;justify-content:space-between;";
+            row.innerHTML = `
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div class="avatar">${c.avatarData ? `<img src="${c.avatarData}" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">` : (c.name[0] || "K").toUpperCase()}</div>
+                    <div><div class="chat-item-name">${c.name}</div><div class="chat-item-last">Голосовой вызов hivox</div></div>
+                </div>
+                <button class="icon-btn" style="color:var(--coffee-accent) !important;" title="Позвонить">📞</button>
+            `;
+            row.addEventListener("click", () => {
+                if (typeof openChat === "function") openChat(c.name);
+                setTimeout(() => document.getElementById("callBtn")?.click(), 150);
+            });
+            chatList.appendChild(row);
+        });
+    });
+
+    // Возврат обратно на вкладку «Чаты»
+    sidebar.querySelector('[data-tab="chats"]')?.addEventListener("click", () => {
+        callsBtn.classList.remove("active");
+        const titleEl = document.querySelector(".chat-list-panel .panel-header h2");
+        if (titleEl) titleEl.textContent = "hivox";
+        if (typeof renderChats === "function") renderChats();
+    });
+});
+</script>
+<script src="real-calls.js"></script>
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+    const inputBar = document.querySelector(".input-bar");
+    const msgInput = document.getElementById("messageInput");
+    if (!inputBar || !msgInput) return;
+
+    // 1. Кнопка "+" слева в строке ввода на смартфоне
+    const plusBtn = document.createElement("button");
+    plusBtn.type = "button";
+    plusBtn.id = "kvMobileAttachMenuBtn";
+    plusBtn.className = "tool-btn";
+    plusBtn.textContent = "+";
+    plusBtn.style.cssText = "font-size:20px;font-weight:700;color:var(--coffee-accent) !important;";
+    inputBar.insertBefore(plusBtn, inputBar.firstChild);
+
+    // 2. Всплывающее мини-меню над кнопкой "+"
+    const pop = document.createElement("div");
+    pop.id = "kvMobileAttachPopover";
+    pop.className = "hidden";
+    pop.style.cssText = "position:fixed;left:12px;bottom:64px;width:190px;background:var(--cream-panel,#FFFDF9);border:1px solid var(--border-latte,#E6D8C9);border-radius:14px;box-shadow:0 10px 28px rgba(28,19,14,0.2);padding:6px;z-index:5000;display:flex;flex-direction:column;gap:4px;";
+    pop.innerHTML = `
+        <button type="button" class="kv-av-opt" id="kvMobActPhoto">📷 Прикрепить фото</button>
+        <button type="button" class="kv-av-opt" id="kvMobActSketch">🎨 Общая доска</button>
+        <button type="button" class="kv-av-opt" id="kvMobActEmoji">😊 Смайлы</button>
+    `;
+    document.body.appendChild(pop);
+
+    plusBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        pop.classList.toggle("hidden");
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!e.target.closest("#kvMobileAttachPopover") && !e.target.closest("#kvMobileAttachMenuBtn")) {
+            pop.classList.add("hidden");
+        }
+    });
+
+    document.getElementById("kvMobActPhoto")?.addEventListener("click", () => {
+        pop.classList.add("hidden");
+        document.getElementById("chatImageInput")?.click();
+    });
+    document.getElementById("kvMobActSketch")?.addEventListener("click", () => {
+        pop.classList.add("hidden");
+        document.getElementById("openSketchBtn")?.click();
+    });
+    document.getElementById("kvMobActEmoji")?.addEventListener("click", () => {
+        pop.classList.add("hidden");
+        document.getElementById("emojiBtn")?.click();
+    });
+});
+</script>
+<style>
+@media (max-width: 768px) {
+    .chat-header {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 8px 10px !important;
+        min-height: 54px !important;
+        gap: 8px !important;
+    }
+    .chat-header-info {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+    }
+    #currentChatTitle, #currentChatStatus {
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        max-width: 185px !important;
+    }
+    #toggleProfileBtn {
+        display: none !important;
+    }
+}
+</style>
+<script>
+setInterval(() => {
+    if (window.innerWidth <= 768) {
+        const profBtn = document.getElementById("toggleProfileBtn");
+        if (profBtn) profBtn.style.setProperty("display", "none", "important");
+        const hdr = document.querySelector(".chat-header");
+        if (hdr) hdr.style.cssText = "display:flex !important;align-items:center !important;justify-content:space-between !important;padding:8px 10px !important;min-height:54px !important;";
+    }
+}, 400);
+</script>
+ <script>
+setInterval(() => {
+    // 1. Полностью убираем старую панель профиля, которая торчит слева под шапкой
+    const oldProf = document.getElementById("profilePanel");
+    if (oldProf) oldProf.remove();
+
+    // 2. Убираем лишние дублирующие шестерёнки из верхней шапки чата
+    const gears = document.querySelectorAll(".chat-header-actions button");
+    gears.forEach(btn => {
+        if (btn.id !== "callBtn" && btn.id !== "toggleProfileBtn") btn.remove();
+    });
+}, 300);
+</script>
+<script>
+setInterval(() => {
+    document.title = document.title.replace(/kivox/gi, "HIVOX");
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+        if (/kivox/i.test(node.nodeValue)) {
+            node.nodeValue = node.nodeValue
+                .replace(/KIVOX/g, "HIVOX")
+                .replace(/Kivox/g, "Hivox")
+                .replace(/kivox/g, "hivox");
+        }
+    }
+}, 400);
+</script>
 
 
 </body>
