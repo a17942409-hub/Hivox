@@ -1020,7 +1020,45 @@ setInterval(() => {
     }
 }, 400);
 </script>
+<script src="pwa-app.js"></script>
 
+<script src="reactions-and-alerts.js"></script>
+<script src="reactions-and-alerts.js"></script>
+<script src="private-auth.js"></script>
+<script src="hivox-core-plus.js"></script>
+<script src="security-and-legal.js"></script>
+<script>
+document.addEventListener("pointerdown", (e) => {
+    const target = e.target.closest(".chat-item, .btn-primary, .btn-coral, .btn-outline, .side-btn");
+    if (!target) return;
+    const rect = target.getBoundingClientRect();
+    const size = Math.max(rect.width, rect.height);
+    const dot = document.createElement("span");
+    dot.className = "hv-ripple-dot";
+    dot.style.width = dot.style.height = size + "px";
+    dot.style.left = (e.clientX - rect.left - size / 2) + "px";
+    dot.style.top = (e.clientY - rect.top - size / 2) + "px";
+    if (getComputedStyle(target).position === "static") target.style.position = "relative";
+    target.style.overflow = "hidden";
+    target.appendChild(dot);
+    setTimeout(() => dot.remove(), 600);
+});
+</script>
+<script src="hivox-session-guard.js"></script>
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+    if (typeof window.renderChats === "function") {
+        const origRender = window.renderChats;
+        let lastSnapshot = "";
+        window.renderChats = function(...args) {
+            const snap = JSON.stringify((typeof chatsData !== "undefined" ? chatsData : []).map(c => c.name + "|" + (c.avatarData ? 1 : 0) + "|" + (c.messages?.slice(-1)[0]?.text || "")));
+            if (snap === lastSnapshot && document.getElementById("chatList")?.children.length > 0) return;
+            lastSnapshot = snap;
+            return origRender.apply(this, args);
+        };
+    }
+});
+</script>
 
 </body>
 </html>

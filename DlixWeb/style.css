@@ -2096,4 +2096,98 @@ body,
         gap: 2px !important;
     }
 }
+/* ================= ПРЕМИАЛЬНЫЕ АНИМАЦИИ ИНТЕРФЕЙСА HIVOX ================= */
+
+/* 1. Пружинистое вылетание сообщений слева (входящие) и справа (мои) */
+@keyframes hvMsgInLeft {
+    0% { opacity: 0; transform: translateX(-18px) translateY(8px) scale(0.95); }
+    70% { opacity: 1; transform: translateX(3px) translateY(-1px) scale(1.01); }
+    100% { opacity: 1; transform: translateX(0) translateY(0) scale(1); }
+}
+
+@keyframes hvMsgInRight {
+    0% { opacity: 0; transform: translateX(18px) translateY(8px) scale(0.95); }
+    70% { opacity: 1; transform: translateX(-3px) translateY(-1px) scale(1.01); }
+    100% { opacity: 1; transform: translateX(0) translateY(0) scale(1); }
+}
+
+.message-row {
+    animation: hvMsgInLeft 0.28s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+.message-row.my {
+    animation: hvMsgInRight 0.28s cubic-bezier(0.22, 1, 0.36, 1) both !important;
+}
+
+/* 2. Плавное выезжание карточек в списке чатов и подсветка при наведении */
+@keyframes hvChatSlideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.chat-item {
+    animation: hvChatSlideUp 0.25s ease both !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.chat-item:hover {
+    transform: translateX(4px) !important;
+}
+
+/* 3. Оживление иконок при наведении (звонок, скрепка, отправка) */
+.send-btn:hover svg {
+    transform: translate(2px, -2px) scale(1.1) !important;
+}
+
+#callBtn:hover svg {
+    animation: hvPhoneRing 0.45s ease-in-out !important;
+}
+
+@keyframes hvPhoneRing {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-16deg); }
+    50% { transform: rotate(16deg); }
+    75% { transform: rotate(-10deg); }
+}
+
+.icon-btn svg,
+.tool-btn svg,
+.send-btn svg {
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+.icon-btn:hover svg,
+.tool-btn:hover svg {
+    transform: scale(1.15) !important;
+}
+
+/* 4. Эффект волны (Ripple) при клике и всплытие тостов */
+@keyframes hvRippleWave {
+    from { transform: scale(0); opacity: 0.45; }
+    to { transform: scale(3.5); opacity: 0; }
+}
+
+.hv-ripple-dot {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(140, 88, 58, 0.28);
+    pointer-events: none;
+    animation: hvRippleWave 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* 5. Плавное проявление экрана при входе в приложение */
+@keyframes hvAppReveal {
+    from { opacity: 0; transform: scale(0.985); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#appScreen:not(.hidden) {
+    animation: hvAppReveal 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
+}
+/* Убираем дёрганье и мигание списка чатов при фоновом обновлении */
+.chat-item {
+    animation: none !important;
+    transition: background-color 0.15s ease !important;
+}
 
